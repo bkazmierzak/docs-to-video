@@ -1,0 +1,39 @@
+{
+  "name": "docs-to-video",
+  "version": "1.0.0",
+  "description": "General, reusable TypeScript/Node.js pipeline that converts documentation sites into narrated MP4 videos using Playwright, Remotion, and FFmpeg without paid API keys.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "pipeline": "tsx src/cli.ts",
+    "crawl": "tsx src/cli.ts --stage crawl",
+    "storyboard": "tsx src/cli.ts --stage storyboard",
+    "tts": "tsx src/cli.ts --stage tts",
+    "preview": "tsx src/cli.ts --stage preview",
+    "render": "tsx src/cli.ts --stage render",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "cheerio": "^1.2.0",
+    "dotenv": "^18.0.10",
+    "node-edge-tts": "^1.2.12",
+    "playwright": "^1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "turndown": "^7.2.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/turndown": "^5.0.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
